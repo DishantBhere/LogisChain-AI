@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Test_Rows
+Logistic Regression,0.7119,0.7834,0.656,0.7141,0.7811,36104
