@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚚 LogisChain AI
+# 🐬 LogisChain AI System 
 
 ### AI-Powered Supply Chain Risk Intelligence & Financial Decision System
 
