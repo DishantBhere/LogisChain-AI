@@ -1,0 +1,59 @@
+Feature,Definition / Formula,Data Source,Update Frequency,Expected Range,Financial Rationale
+On-Time Delivery Rate,On-time shipments / total shipments,Shipment data,Daily,0–100%,Measures delivery reliability
+Late Delivery Rate,Late shipments / total shipments,Shipment data,Daily,0–100%,Higher values indicate operational and financial risk
+Average Delivery Lead Time,Mean delivery time per shipment,Shipment data,Daily,Days,Longer lead time increases working-capital exposure
+Lead Time Variability,Standard deviation of delivery lead time,Shipment data,Weekly,>= 0 days,Higher variability increases safety-stock requirements
+Delivery Delay Frequency,Number of delayed shipments / total shipments,Shipment data,Weekly,0–100%,Signals recurring service problems
+OTIF Rate,Orders delivered on time and in full / total orders,Shipment and order data,Weekly,0–100%,Indicates service quality and operational reliability
+Perfect Order Rate,Perfect orders / total orders,Order and shipment data,Weekly,0–100%,Captures overall order execution quality
+Fill Rate,Demand fulfilled without backorder / total demand,Order and inventory data,Weekly,0–100%,Low fill rate can indicate inventory stress
+Order Cycle Time,Order completion time from placement to delivery,Order data,Daily,Days,Long cycle times increase operational exposure
+Logistics Cost Ratio,Logistics cost / revenue,Financial and logistics data,Monthly,0–100%,Higher logistics costs compress margins
+Freight Cost per Unit,Freight cost / units shipped,Shipment cost data,Weekly,>= 0,Measures transportation cost efficiency
+Cost per Shipment,Total logistics cost / shipment count,Logistics data,Weekly,>= 0,Tracks shipment-level cost pressure
+Discount-to-Sales Ratio,Total discount / sales,Order data,Daily,0–100%,High discounts may reduce profitability
+Profit Margin,Profit / sales,Order and financial data,Daily,Percentage,Measures operating profitability
+Order Profitability,Profit generated per order,Order data,Daily,>= 0 or negative,Identifies profitable and loss-making orders
+Inventory Turnover,COGS / average inventory,Inventory and financial data,Monthly,>= 0,Measures inventory efficiency
+Inventory Holding Cost,Average inventory × holding-cost rate,Inventory and financial data,Monthly,>= 0,Higher cost increases working-capital needs
+Days Inventory Outstanding (DIO),Average inventory / COGS × 365,Inventory and financial data,Monthly,Days,Measures capital tied up in inventory
+Days Sales Outstanding (DSO),Accounts receivable / revenue × 365,Financial data,Monthly,Days,Measures collection period
+Days Payable Outstanding (DPO),Accounts payable / COGS × 365,Financial data,Monthly,Days,Measures supplier payment period
+Cash Conversion Cycle (CCC),DIO + DSO − DPO,Financial data,Monthly,Days,Measures working-capital cycle
+CCC Change,Current CCC − previous CCC,Financial data,Monthly,Positive/negative days,Detects working-capital deterioration
+Working Capital Requirement,Operating current assets − operating current liabilities,Financial data,Monthly,Currency,Estimates funding requirement
+Cash Conversion Efficiency,Operating cash flow / revenue,Financial data,Monthly,Percentage,Measures efficiency of converting sales into cash
+Node Degree,Number of connected supply-chain nodes,Supply-chain graph,Daily,Integer >= 0,Measures network connectivity
+Betweenness Centrality,Fraction of shortest paths passing through a node,Supply-chain graph,Weekly,0–1,Identifies critical intermediary nodes
+PageRank,Network importance score based on connected nodes,Supply-chain graph,Weekly,0–1,Identifies strategically important nodes
+Geographic Concentration,Share of activity concentrated in a geographic region,Location data,Monthly,0–100%,High concentration increases geographic risk
+Supplier Concentration,Share of sourcing from major suppliers,Supplier data,Monthly,0–100%,High concentration increases dependency risk
+Customer Concentration,Share of revenue from major customers,Customer data,Monthly,0–100%,High concentration increases revenue dependency
+Route Concentration,Share of shipments using major routes,Shipment data,Weekly,0–100%,Identifies route dependency
+Single-Source Dependency,Share of critical inputs with one supplier,Supplier data,Monthly,0–100%,Single-source dependencies increase disruption risk
+Probability of Default,Estimated probability of financial default,Financial risk model,Monthly,0–100%,Core credit-risk measure
+Expected Loss,PD × LGD × EAD,Financial risk model,Monthly,Currency,Estimates expected credit loss
+Exposure at Default,Expected outstanding exposure at default,Financial data,Monthly,Currency,Measures financial exposure
+Loss Given Default,Expected loss / exposure at default,Financial risk model,Monthly,0–100%,Measures severity of default loss
+Credit Risk Score,Model-derived credit risk score,Financial risk model,Monthly,Model-dependent,Summarizes borrower risk
+Risk-Adjusted Margin,Revenue margin adjusted for expected risk,Financial and risk data,Monthly,Percentage,Measures profitability after risk adjustment
+Covenant Utilization,Current covenant usage / covenant limit,Financial data,Monthly,0–100%+,Detects proximity to financial covenant limits
+Liquidity Stress Score,Composite measure of liquidity pressure,Financial and operational data,Weekly,Model-dependent,Detects potential liquidity stress
+7-Day Rolling Sales,Rolling 7-day average sales,Sales data,Daily,Currency,Captures short-term demand level
+30-Day Rolling Sales,Rolling 30-day average sales,Sales data,Daily,Currency,Captures medium-term demand level
+Sales Volatility,Standard deviation of sales over a rolling window,Sales data,Daily,>= 0,High volatility increases planning risk
+Order Volume Trend,Change in order volume over time,Order data,Daily,Percentage,Detects demand growth or decline
+Late Delivery Trend,Change in late-delivery rate over time,Shipment data,Weekly,Percentage points,Detects worsening delivery performance
+Demand Growth Rate,Percentage change in demand,Sales/order data,Weekly,Percentage,Measures demand expansion or contraction
+Forecast Error,Actual value − forecast value,Forecasting model,Daily,Numeric,Measures forecast accuracy
+Forecast Confidence,Confidence/uncertainty associated with forecast,Forecasting model,Daily,Model-dependent,Indicates reliability of forecast
+Scheduled Shipping Days,Promised shipment duration,Shipment data,Daily,Days,Represents planned delivery duration
+Order Item Quantity,Number of units in an order item,Order data,Daily,Integer >= 0,Measures shipment volume
+Order Item Discount Rate,Discount / product price,Order data,Daily,0–100%,Measures pricing pressure
+Order Item Profit Ratio,Profit / order item sales,Order data,Daily,Percentage,Measures item-level profitability
+Sales per Customer,Total sales attributed to customer,Order data,Daily,Currency,Measures customer revenue contribution
+Benefit per Order,Benefit/profit associated with order,Order data,Daily,Currency,Measures order-level economic contribution
+Shipping Mode,Transportation/shipping method,Shipment data,Daily,Categorical,Different modes carry different cost and reliability profiles
+Market,Market/region associated with order,Order data,Daily,Categorical,Supports geographic risk segmentation
+Customer Segment,Customer segment classification,Customer data,Daily,Categorical,Supports customer-level risk segmentation
+Product Price,Price of the product,Product/order data,Daily,Currency,Important for revenue and margin analysis

@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Training_Time_Seconds
+Logistic Regression,0.7119,0.7834,0.656,0.7141,0.7811,10.46
+Random Forest,0.6907,0.7958,0.5863,0.6752,0.7559,6.2
+Decision Tree,0.7024,0.8465,0.5586,0.6731,0.7511,7.63
