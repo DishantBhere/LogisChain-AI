@@ -45,4 +45,4 @@ def main():
     print("Commit only verified changes with descriptive messages.")
 
 if __name__ == "__main__":
-    main()
+    main(
